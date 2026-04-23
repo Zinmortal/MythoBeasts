@@ -1,6 +1,6 @@
 # 🐉 MythoBeasts
 
-> Un juego RPG web estilo Pokémon con criaturas mitológicas únicas, construido con HTML5 Canvas y JavaScript vanilla.
+> Un juego RPG web estilo captira de criaturas mitológicas únicas, construido con HTML5 Canvas y JavaScript vanilla.
 
 ![Status](https://img.shields.io/badge/status-en%20desarrollo-yellow)
 ![License](https://img.shields.io/badge/license-MIT-blue)
