@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta name="description" content="MythoBeasts - RPG web de criaturas mitológicas estilo Pokémon">
+    <title>MythoBeasts — Criaturas Mitológicas</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="bg-layer" class="game-canvas"></canvas>
+        <canvas id="entity-layer" class="game-canvas"></canvas>
+        <canvas id="ui-layer" class="game-canvas"></canvas>
+        <div id="overlay-ui"></div>
+    </div>
+
+    <!-- Engine -->
+    <script src="js/engine/input.js"></script>
+    <script src="js/engine/renderer.js"></script>
+    <script src="js/engine/save.js"></script>
+    <script src="js/engine/game.js"></script>
+
+    <!-- Data -->
+    <script src="js/data/types.js"></script>
+    <script src="js/data/moves.js"></script>
+    <script src="js/data/creatures.js"></script>
+    <script src="js/data/items.js"></script>
+    <script src="js/data/maps.js"></script>
+
+    <!-- Rendering -->
+    <script src="js/rendering/spriteGen.js"></script>
+    <script src="js/rendering/animations.js"></script>
+    <script src="js/rendering/particles.js"></script>
+
+    <!-- Entities -->
+    <script src="js/entities/creature.js"></script>
+    <script src="js/entities/player.js"></script>
+    <script src="js/entities/npc.js"></script>
+
+    <!-- Systems -->
+    <script src="js/systems/battle.js"></script>
+    <script src="js/systems/capture.js"></script>
+    <script src="js/systems/evolution.js"></script>
+    <script src="js/systems/experience.js"></script>
+    <script src="js/systems/inventory.js"></script>
+
+    <!-- UI -->
+    <script src="js/ui/dialog.js"></script>
+    <script src="js/ui/battleUI.js"></script>
+    <script src="js/ui/hud.js"></script>
+    <script src="js/ui/transition.js"></script>
+
+    <!-- States -->
+    <script src="js/states/titleState.js"></script>
+    <script src="js/states/worldState.js"></script>
+    <script src="js/states/battleState.js"></script>
+    <script src="js/states/menuState.js"></script>
+    <script src="js/states/teamState.js"></script>
+    <script src="js/states/bestiaryState.js"></script>
+
+    <!-- Main -->
+    <script src="js/main.js"></script>
+</body>
+</html>

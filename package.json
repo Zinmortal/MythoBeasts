@@ -1,0 +1,13 @@
+{
+  "name": "mythobeasts",
+  "version": "0.1.0",
+  "description": "Un juego RPG web estilo Pokémon con criaturas mitológicas únicas",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve . -l 3000"
+  },
+  "keywords": ["game", "rpg", "pokemon", "mythical", "creatures", "html5", "canvas"],
+  "author": "Zinmortal",
+  "license": "MIT"
+}
